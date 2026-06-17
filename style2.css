@@ -1,11 +1,33 @@
 h1 {
-	color: darkblue;
-	font-family: Georgia, serif;;
-	text-align: center;
-	font-size: 36px
+    color: darkblue;
+    font-family: Georgia, serif;
+    text-align: center;
+    font-size: 36px;
 }
+
+th {
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+    padding: 12px;
+}
+
 td {
-	padding: 10px;
-	border: 1px solid #ddd;
-	text-align: center;
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+    background-color: #f9f9f9;
+    color: #333;
+    font-size: 16px;
 }
+
+footer a {
+    text-decoration: none;
+    color: #0066cc;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: #ff6600;
+}
+
